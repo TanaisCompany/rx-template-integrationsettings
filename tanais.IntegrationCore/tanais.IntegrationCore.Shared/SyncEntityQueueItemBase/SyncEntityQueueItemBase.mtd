@@ -147,8 +147,8 @@
           ],
           "IsAncestorMetadata": true,
           "Overridden": [
-            "Controls",
-            "ColumnDefinitions"
+            "ColumnDefinitions",
+            "Controls"
           ],
           "SharedNestedGroupsAlignment": true,
           "Versions": []
@@ -474,7 +474,7 @@
         {
           "Name": "retryIteration",
           "ParameterType": "global::System.Nullable<global::System.Int32>",
-          "ParameterTypeFullName": "System.Nullable"
+          "ParameterTypeFullName": "System.Nullable`1[[System.Int32]]"
         }
       ],
       "ReturnType": "void",

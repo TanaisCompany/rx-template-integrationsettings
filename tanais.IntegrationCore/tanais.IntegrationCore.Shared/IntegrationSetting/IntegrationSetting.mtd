@@ -273,8 +273,8 @@
       "Name": "Status",
       "IsAncestorMetadata": true,
       "Overridden": [
-        "IsShowedInList",
         "CanBeSearch",
+        "IsShowedInList",
         "IsVisibility"
       ]
     },

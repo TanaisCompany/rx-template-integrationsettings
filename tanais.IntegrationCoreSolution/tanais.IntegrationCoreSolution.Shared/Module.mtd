@@ -32,9 +32,11 @@
   "IsolatedAssemblyName": "Tanais.IntegrationCoreSolution.Isolated",
   "IsolatedNamespace": "Tanais.IntegrationCoreSolution.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "Tanais",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Tanais.IntegrationCoreSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Tanais.IntegrationCoreSolution.Server",
   "ServerNamespace": "Tanais.IntegrationCoreSolution.Server",
   "SharedAssemblyName": "Tanais.IntegrationCoreSolution.Shared",
@@ -45,7 +47,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
